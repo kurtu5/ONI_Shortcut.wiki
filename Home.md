@@ -1,6 +1,6 @@
 Welcome to the ONI_Shortcut wiki!
 
-Quick and easy keyboard shortcuts to access both overlays and build menus.  Instead of typing F6 and then 5 to show the plumbing overlay and also the build menu for plumbing, but type 1.  Plus some other things.
+Quick and easy keyboard shortcuts to access both overlays and build menus.  Instead of typing F6 and then 5 to show the plumbing overlay and also the build menu for plumbing, just type 1.  Plus some other things.
 
 Keyboard Shortcuts:
 
@@ -10,7 +10,16 @@ Keyboard Shortcuts:
     4 - Open Automation Overlay and its build menu
     5 - Open Shipping Overlay and its build menu
 
+    # Initially I used Capslock+<number> to do the above shorcuts.  But I used them so much and the actual numbers so little that I swapped them.
+    Capslock+1 - Type 1
+    Capslock+2 - Type 2
+    Capslock+3 - Type 3
+    Capslock+4 - Type 4
+    Capslock+5 - Type 5
+
     Capslock+x - Use pliers to cut utilities(For the Pliers mod that I have personally installed)
+
+
 
 Mouse Shortcuts:
 
